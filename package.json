@@ -1,0 +1,12 @@
+{
+  "name": "oss-leaderboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "开源科技榜：每日更新的科技类开源项目榜单",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "translate": "node scripts/translate.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

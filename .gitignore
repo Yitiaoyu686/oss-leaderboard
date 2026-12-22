@@ -1,0 +1,6 @@
+node_modules/
+_site/
+.workbuddy/
+data/cache/
+*.genie
+.DS_Store
